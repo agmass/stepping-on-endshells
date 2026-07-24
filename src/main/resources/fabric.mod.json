@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "stepping-on-endshells",
+	"version": "${version}",
+	"name": "Stepping On Endshells",
+	"description": "Don't ender pearls look tasty?",
+	"authors": [
+		"agmas"
+	],
+	"license": "LGPL-3.0",
+	"icon": "assets/stepping-on-endshells/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.agmas.SteppingOnEndshells"
+		],
+		"client": [
+			"org.agmas.client.SteppingOnEndshellsClient"
+		],
+		"fabric-datagen": [
+			"org.agmas.client.SteppingOnEndshellsDataGenerator"
+		]
+	},
+	"mixins": [
+		"stepping-on-endshells.mixins.json",
+		{
+			"config": "stepping-on-endshells.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": "*",
+		"minecraft": "${minecraft_version}",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

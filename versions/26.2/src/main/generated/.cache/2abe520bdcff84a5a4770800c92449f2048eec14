@@ -1,0 +1,9 @@
+// 26.2	-999999999-01-01T00:00:00	Stepping On Endshells/Stepping On Endshells Recipes
+726ec289c24b44e216a30bd10f6dcad5b33acdf8 data/stepping-on-endshells/advancement/recipes/combat/enderstone.json
+d254b962d7d32f321263cda670ff03248e56cd23 data/stepping-on-endshells/advancement/recipes/combat/fake_ender_pearl.json
+f2c2e8684d020c05341f1b93a4312795ee4756ed data/stepping-on-endshells/advancement/recipes/food/scrambled_ender_pearl.json
+13cc06ba84e92f9e492914c69033930a12865753 data/stepping-on-endshells/advancement/recipes/food/stick.json
+bc5aa2684f84e8768808238c2adf19f3e49fbafc data/stepping-on-endshells/recipe/enderstone.json
+8a028eebe0e38c02e00a9a45ec3a66accfa5d225 data/stepping-on-endshells/recipe/fake_ender_pearl.json
+5c9e5b04bd93c2e0162a040eddba9c5c97774dd9 data/stepping-on-endshells/recipe/scrambled_ender_pearl.json
+226d72d7eae011f44e454c14bfd56c2b5d7f7454 data/stepping-on-endshells/recipe/stick.json

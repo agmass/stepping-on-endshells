@@ -1,0 +1,59 @@
+package org.agmas.init;
+
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import org.agmas.SteppingOnEndshells;
+
+import java.util.function.Function;
+
+public class ModBlocks {
+
+    public static final Block ENDERSTONE = register(
+            "enderstone",
+            Block::new,
+            BlockBehaviour.Properties.of().sound(SoundType.AMETHYST).lightLevel((l)->15),
+            true
+    );
+
+    private static Block register(String name, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties, boolean shouldRegisterItem) {
+
+        Block block = blockFactory.apply(properties
+                //? if >=1.21.4 {
+                /*.setId(keyOfBlock(name))
+                *///? }
+        );
+
+        // Sometimes, you may not want to register an item for the block.
+        // Eg: if it's a technical block like `minecraft:moving_piston` or `minecraft:end_gateway`
+        if (shouldRegisterItem) {
+
+            BlockItem blockItem = new BlockItem(block, new Item.Properties()
+                    //? if >=1.21.4 {
+                    /*.setId(keyOfItem(name)).useBlockDescriptionPrefix()
+                    *///? }
+                    );
+            Registry.register(BuiltInRegistries.ITEM, SteppingOnEndshells.id(name), blockItem);
+        }
+
+        return Registry.register(BuiltInRegistries.BLOCK, SteppingOnEndshells.id(name), block);
+    }
+
+    //? if >=1.21.4 {
+    /*private static ResourceKey<Block> keyOfBlock(String name) {
+        return ResourceKey.create(Registries.BLOCK, SteppingOnEndshells.id( name));
+    }
+
+    private static ResourceKey<Item> keyOfItem(String name) {
+        return ResourceKey.create(Registries.ITEM, SteppingOnEndshells.id(name));
+    }*/
+    //? }
+
+    public static void init() {}
+}

@@ -1,0 +1,16 @@
+// 26.2	-999999999-01-01T00:00:00	Stepping On Endshells/Model Definitions
+fb4bedc79efa23d2aef04aff6a8300259b071dbd assets/stepping-on-endshells/blockstates/enderstone.json
+57cac6773ec659a61dbfd94d3b6339faa94762bf assets/stepping-on-endshells/items/cracked_ender_pearl.json
+a8388813084497781dd78761d264e377fac7790e assets/stepping-on-endshells/items/ender_essence.json
+50b91a930641910eeecd871fc295a49f7858a43b assets/stepping-on-endshells/items/ender_pearl_nugget.json
+9dcfdfffafa0c74d0e98f54c821038e3185902a3 assets/stepping-on-endshells/items/ender_yolk.json
+4955d5fe3cabff41e2742a85a55a05e3bba957d5 assets/stepping-on-endshells/items/enderstone.json
+a80302f5a18558cced479c9826471791239e4d37 assets/stepping-on-endshells/items/fake_ender_pearl.json
+0a927da09f01fb65250e6c5cc1305463379bbf1e assets/stepping-on-endshells/items/scrambled_ender_pearl.json
+3440eeeea97e9710d5d251273c6e1384410be5ef assets/stepping-on-endshells/models/block/enderstone.json
+773fdb0c17b870763f78ce1a517e1973f7efa670 assets/stepping-on-endshells/models/item/cracked_ender_pearl.json
+5beef379cd2f9a2f05cff1082f2effa204292a54 assets/stepping-on-endshells/models/item/ender_essence.json
+86f2aeb5b04b4a683c4a9fe9de43cdc0172686be assets/stepping-on-endshells/models/item/ender_pearl_nugget.json
+0f39247fd11d68ec3e818a46292c356a46b97ec7 assets/stepping-on-endshells/models/item/ender_yolk.json
+c551fa5b728383c27baa21620b8a24c6c69bd2f8 assets/stepping-on-endshells/models/item/fake_ender_pearl.json
+54a4b209048998caa242c06c1d52d6a51244b855 assets/stepping-on-endshells/models/item/scrambled_ender_pearl.json

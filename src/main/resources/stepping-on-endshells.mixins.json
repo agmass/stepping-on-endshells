@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "org.agmas.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+      "EnderPearlCrunchMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

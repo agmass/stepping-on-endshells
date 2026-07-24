@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.1,
+  "ingredient": "stepping-on-endshells:ender_yolk",
+  "result": {
+    "id": "stepping-on-endshells:scrambled_ender_pearl"
+  }
+}
