@@ -9,6 +9,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.Material;
 import org.agmas.SteppingOnEndshells;
 
 import java.util.function.Function;
@@ -18,7 +19,12 @@ public class ModBlocks {
     public static final Block ENDERSTONE = register(
             "enderstone",
             Block::new,
-            BlockBehaviour.Properties.of().sound(SoundType.AMETHYST).lightLevel((l)->15),
+            //? if >1.19 {
+            /*BlockBehaviour.Properties.of()
+            *///? } else {
+            BlockBehaviour.Properties.of(Material.METAL)
+            //? }
+                    .sound(SoundType.AMETHYST).lightLevel((l)->15),
             true
     );
 

@@ -33,10 +33,10 @@ public class ModItems {
             //? if >=1.21.4 {
             /*new FoodProperties.Builder().alwaysEdible().nutrition(1).saturationModifier(0.1f).build(), Consumables.CHORUS_FRUIT)
              *///? } else if >=1.21.1 {
-            new FoodProperties.Builder().alwaysEdible().nutrition(1).saturationModifier(0.1f).build())
-            //? } else {
-            /*new FoodProperties.Builder().alwaysEat().nutrition(1).saturationMod(0.1f).build())
-             *///? }
+            /*new FoodProperties.Builder().alwaysEdible().nutrition(1).saturationModifier(0.1f).build())
+            *///? } else {
+            new FoodProperties.Builder().alwaysEat().nutrition(1).saturationMod(0.1f).build())
+             //? }
     );
     public static final Item SCRAMBLED_ENDER_PEARL = register("scrambled_ender_pearl",
             //? if >=1.21.4 {
@@ -48,10 +48,10 @@ public class ModItems {
             //? if >=1.21.4 {
             /*new FoodProperties.Builder().alwaysEdible().nutrition(6).saturationModifier(0.5f).build(), Consumables.CHORUS_FRUIT)
             *///? } else if >=1.21.1 {
-            new FoodProperties.Builder().alwaysEdible().nutrition(6).saturationModifier(0.5f).build())
-            //? } else {
-            /*new FoodProperties.Builder().alwaysEat().nutrition(6).saturationMod(0.5f).build())
-            *///? }
+            /*new FoodProperties.Builder().alwaysEdible().nutrition(6).saturationModifier(0.5f).build())
+            *///? } else {
+            new FoodProperties.Builder().alwaysEat().nutrition(6).saturationMod(0.5f).build())
+            //? }
     );
 
     public static final Item CRACKED_ENDER_PEARL = register("cracked_ender_pearl", Item::new, new Item.Properties());

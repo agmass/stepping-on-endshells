@@ -30,10 +30,10 @@ import java.util.concurrent.CompletableFuture;
         public ModLootTableProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
          //? }
         //? if <1.21.1 {
-        /*super(output);
-         *///?} else {
-        super(output, registriesFuture);
-        //? }
+        super(output);
+         //?} else {
+        /*super(output, registriesFuture);
+        *///? }
     }
 
     @Override

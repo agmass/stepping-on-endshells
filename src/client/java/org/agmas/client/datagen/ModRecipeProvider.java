@@ -8,12 +8,12 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.core.HolderLookup;
 //? if <=1.20.1 {
-/*import net.minecraft.data.recipes.FinishedRecipe;
- *///? }
+import net.minecraft.data.recipes.FinishedRecipe;
+ //? }
 import net.minecraft.data.recipes.RecipeCategory;
 //? if >=1.20.4 {
-import net.minecraft.data.recipes.RecipeOutput;
-//? }
+/*import net.minecraft.data.recipes.RecipeOutput;
+*///? }
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
 import net.minecraft.world.item.Items;
@@ -40,10 +40,10 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         public ModRecipeProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
          //? }
         //? if <1.21.1 {
-        /*super(output);
-         *///?} else {
-        super(output, registriesFuture);
-        //? }
+        super(output);
+         //?} else {
+        /*super(output, registriesFuture);
+        *///? }
     }
 
     public String getName() {
@@ -64,10 +64,10 @@ public class ModRecipeProvider extends FabricRecipeProvider {
             //? if >=1.21.4 {
             /*public void buildRecipes() {
                 *///? } else if >=1.20.4 {
-                public void buildRecipes(RecipeOutput recipeOutput) {
-                 //? } else {
-                /*public void buildRecipes(Consumer<FinishedRecipe> recipeOutput) {
-                 *///? }
+                /*public void buildRecipes(RecipeOutput recipeOutput) {
+                 *///? } else {
+                public void buildRecipes(Consumer<FinishedRecipe> recipeOutput) {
+                 //? }
 
                 //?if >=26.3 {
                 /*RecipeOutput recipeOutput = (RecipeOutput) recipeOutput1;
