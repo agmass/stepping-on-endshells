@@ -29,5 +29,5 @@ The base Ender Yolk is a weaker version of the Chorus Fruit that can be obtained
 
 ![Image with all the items in the mod.](https://cdn.modrinth.com/data/cached_images/54453e577f8d64ed3906fdac80e0a3b55447a67c.png)
 
-## ... Why is this available on 1.20.1?
+## ... Why is this available on 1.18?
 Because I could. And you can't stop me.

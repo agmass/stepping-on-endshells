@@ -10,7 +10,12 @@ import org.agmas.client.datagen.ModRecipeProvider;
 public class SteppingOnEndshellsDataGenerator implements DataGeneratorEntrypoint {
 	@Override
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
-		FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
+		//? if >1.18 {
+		/*FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
+		*///? } else {
+		FabricDataGenerator pack = fabricDataGenerator;
+		//? }
+
 		pack.addProvider(ModLanguageProvider::new);
 		pack.addProvider(ModModelProvider::new);
 		pack.addProvider(ModRecipeProvider::new);

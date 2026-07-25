@@ -2,11 +2,15 @@ package org.agmas.client.datagen;
 
 //? if >=26.1 {
 /*import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
+*///? } else if >1.18 {
+/*import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 *///? } else {
-import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
- //? }
+import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
+//? }
+//? if >1.18 {
+/*import net.minecraft.core.HolderLookup;
+*///? }
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
-import net.minecraft.core.HolderLookup;
 import org.agmas.init.ModBlocks;
 import org.agmas.init.ModItems;
 
@@ -20,10 +24,14 @@ public class ModLanguageProvider extends FabricLanguageProvider {
      *///? } else if >=1.21.1 {
     /*public ModLanguageProvider(FabricDataOutput dataOutput, CompletableFuture<HolderLookup.Provider> registryLookup) {
         super(dataOutput, registryLookup);
+    *///? } else if >1.18 {
+    /*public ModLanguageProvider(FabricDataOutput dataOutput) {
     *///? } else {
-    public ModLanguageProvider(FabricDataOutput dataOutput) {
-        super(dataOutput);
+    public ModLanguageProvider(FabricDataGenerator dataOutput) {
     //? }
+        //? if <1.21.1 {
+        super(dataOutput);
+        //? }
     }
 
     @Override

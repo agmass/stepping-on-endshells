@@ -2,9 +2,11 @@ package org.agmas.client.datagen;
 
 //? if >=26.1 {
 /*import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
+*///? } else if >1.18 {
+/*import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 *///? } else {
-import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
- //? }
+import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
+//? }
 //? if >=1.21.4 {
 /*import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
@@ -16,8 +18,6 @@ import net.minecraft.data.models.ItemModelGenerators;
 import net.minecraft.data.models.model.*;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
 //? }
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemDisplayContext;
 import org.agmas.init.ModBlocks;
 import org.agmas.init.ModItems;
 
@@ -30,8 +30,12 @@ public class ModModelProvider extends FabricModelProvider {
     /*public ModModelProvider(FabricPackOutput output) {
         super(output);
     }
+    *///? } else if >1.18 {
+    /*public ModModelProvider(FabricDataOutput output) {
+        super(output);
+    }
     *///? } else {
-    public ModModelProvider(FabricDataOutput output) {
+    public ModModelProvider(FabricDataGenerator output) {
         super(output);
     }
     //? }

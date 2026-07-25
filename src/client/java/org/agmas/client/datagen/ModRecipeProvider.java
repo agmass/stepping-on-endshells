@@ -2,22 +2,28 @@ package org.agmas.client.datagen;
 
 //? if >=26.1 {
 /*import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
-*///? } else {
-import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
- //? }
+*///? } else >1.18 {
+/*import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+ *///? } else {
+import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
+//? }
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
+//? if >1.18 {
+/*import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.core.HolderLookup;
+*///? }
 //? if <=1.20.1 {
 import net.minecraft.data.recipes.FinishedRecipe;
  //? }
-import net.minecraft.data.recipes.RecipeCategory;
 //? if >=1.20.4 {
 /*import net.minecraft.data.recipes.RecipeOutput;
 *///? }
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.CookingBookCategory;
+//? if >=26.1 {
+/*import net.minecraft.world.item.crafting.CookingBookCategory;
+*///? }
 import net.minecraft.world.item.crafting.Ingredient;
 //?if >=26.3 {
 /*import net.minecraft.world.item.crafting.Recipe;
@@ -36,14 +42,16 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
     //? if >=26.1 {
     /*public ModRecipeProvider(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
-        *///? } else {
-        public ModRecipeProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
-         //? }
+     *///? } else if >1.18 {
+    /*public ModRecipeProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
+     *///? } else {
+    public ModRecipeProvider(FabricDataGenerator output) {
+        //? }
         //? if <1.21.1 {
         super(output);
-         //?} else {
+        //?} else {
         /*super(output, registriesFuture);
-        *///? }
+         *///? }
     }
 
     public String getName() {
@@ -65,15 +73,23 @@ public class ModRecipeProvider extends FabricRecipeProvider {
             /*public void buildRecipes() {
                 *///? } else if >=1.20.4 {
                 /*public void buildRecipes(RecipeOutput recipeOutput) {
-                 *///? } else {
-                public void buildRecipes(Consumer<FinishedRecipe> recipeOutput) {
-                 //? }
+                 *///? } else if >1.18 {
+                /*public void buildRecipes(Consumer<FinishedRecipe> recipeOutput) {
+                *///? } else {
+                public void generateRecipes(Consumer<FinishedRecipe> recipeOutput) {
+                //? }
 
                 //?if >=26.3 {
                 /*RecipeOutput recipeOutput = (RecipeOutput) recipeOutput1;
                 *///? }
 
-                shaped(RecipeCategory.COMBAT, ModItems.FAKE_ENDER_PEARL)
+
+
+                //? if >1.18 {
+                /*shaped(RecipeCategory.COMBAT, ModItems.FAKE_ENDER_PEARL)
+                *///? } else {
+                shaped(ModItems.FAKE_ENDER_PEARL)
+                //? }
                         .pattern("EEE")
                         .pattern("EEE")
                         .pattern("EEE")
@@ -81,7 +97,11 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy("has_ingredient", has(ModItems.ENDER_PEARL_NUGGET))
                         .save(recipeOutput);
 
-                shaped(RecipeCategory.COMBAT, ModBlocks.ENDERSTONE)
+                //? if >1.18 {
+                /*shaped(RecipeCategory.COMBAT, ModBlocks.ENDERSTONE)
+                 *///? } else {
+                shaped(ModBlocks.ENDERSTONE)
+                //? }
                         .pattern("EEE")
                         .pattern("EEE")
                         .pattern("EEE")
@@ -91,7 +111,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
                 SimpleCookingRecipeBuilder.smelting(
                         Ingredient.of(ModItems.ENDER_YOLK),
-                        RecipeCategory.FOOD,
+                        //? if >1.18 {
+                        /*RecipeCategory.FOOD,
+                        *///? }
                         //? if >=26.1 {
                         /*CookingBookCategory.FOOD,
                         *///? }
@@ -102,7 +124,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
                 SimpleCookingRecipeBuilder.smelting(
                         Ingredient.of(ModItems.ENDER_ESSENCE),
-                        RecipeCategory.FOOD,
+                        //? if >1.18 {
+                        /*RecipeCategory.FOOD,
+                         *///? }
                         //? if >=26.1 {
                         /*CookingBookCategory.FOOD,
                         *///? }

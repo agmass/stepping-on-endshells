@@ -1,15 +1,20 @@
 package org.agmas.init;
 
 import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
+//? if >1.18 {
+/*import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+*///? }
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+//? if <=1.19 {
 import net.minecraft.world.level.material.Material;
+//? }
 import org.agmas.SteppingOnEndshells;
 
 import java.util.function.Function;
@@ -41,14 +46,26 @@ public class ModBlocks {
         if (shouldRegisterItem) {
 
             BlockItem blockItem = new BlockItem(block, new Item.Properties()
+                    //? if <=1.18 {
+                    .tab(CreativeModeTab.TAB_BUILDING_BLOCKS)
+                    //? }
                     //? if >=1.21.4 {
                     /*.setId(keyOfItem(name)).useBlockDescriptionPrefix()
                     *///? }
                     );
-            Registry.register(BuiltInRegistries.ITEM, SteppingOnEndshells.id(name), blockItem);
+
+            //? if >1.18 {
+            /*Registry.register(BuiltInRegistries.ITEM, SteppingOnEndshells.id(name), blockItem);
+            *///? } else {
+            Registry.register(Registry.ITEM, SteppingOnEndshells.id(name), blockItem);
+            //? }
         }
 
-        return Registry.register(BuiltInRegistries.BLOCK, SteppingOnEndshells.id(name), block);
+        //? if >1.18 {
+        /*return Registry.register(BuiltInRegistries.BLOCK, SteppingOnEndshells.id(name), block);
+        *///? } else {
+        return Registry.register(Registry.BLOCK, SteppingOnEndshells.id(name), block);
+        //? }
     }
 
     //? if >=1.21.4 {
