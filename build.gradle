@@ -18,12 +18,10 @@ repositories {
 }
 
 loom {
-	splitEnvironmentSourceSets()
 
 	mods {
 		"stepping-on-endshells" {
 			sourceSet sourceSets.main
-			sourceSet sourceSets.client
 		}
 	}
 }
@@ -31,6 +29,7 @@ loom {
 fabricApi {
 	configureDataGeneration {
 		client = true
+		modId = "stepping-on-endshells"
 	}
 }
 
@@ -67,7 +66,11 @@ processResources {
 
 
 tasks.withType(JavaCompile).configureEach {
-	it.options.release = 21
+	if (stonecutter.current.parsed > "1.16.5") {
+		it.options.release = 14
+	} else {
+		it.options.release = 8
+	}
 }
 
 java {
@@ -76,8 +79,13 @@ java {
 	// If you remove this line, sources will not be generated.
 	withSourcesJar()
 
-	sourceCompatibility = JavaVersion.VERSION_21
-	targetCompatibility = JavaVersion.VERSION_21
+	if (stonecutter.current.parsed > "1.16") {
+		sourceCompatibility = JavaVersion.VERSION_14
+		targetCompatibility = JavaVersion.VERSION_14
+	} else {
+		sourceCompatibility = JavaVersion.VERSION_1_8
+		targetCompatibility = JavaVersion.VERSION_1_8
+	}
 }
 
 jar {

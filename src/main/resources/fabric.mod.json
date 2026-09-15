@@ -12,26 +12,21 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"org.agmas.SteppingOnEndshells"
+		  "org.agmas.SteppingOnEndshells"
 		],
 		"client": [
-			"org.agmas.client.SteppingOnEndshellsClient"
+          "org.agmas.SteppingOnEndshellsClient"
 		],
 		"fabric-datagen": [
-			"org.agmas.client.SteppingOnEndshellsDataGenerator"
+          "org.agmas.SteppingOnEndshellsDataGenerator"
 		]
 	},
 	"mixins": [
-		"stepping-on-endshells.mixins.json",
-		{
-			"config": "stepping-on-endshells.client.mixins.json",
-			"environment": "client"
-		}
+		"stepping-on-endshells.mixins.json"
 	],
 	"depends": {
 		"fabricloader": "*",
 		"minecraft": "${minecraft_version}",
-		"java": ">=17",
-		"fabric-api": "*"
+		"java": ">=8"
 	}
 }

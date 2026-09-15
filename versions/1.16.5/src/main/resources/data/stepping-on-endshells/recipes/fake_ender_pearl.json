@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "stepping-on-endshells:ender_pearl_nugget"
+    }
+  },
+  "result": {
+    "item": "stepping-on-endshells:fake_ender_pearl"
+  }
+}

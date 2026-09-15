@@ -25,30 +25,42 @@ import java.util.Random;
 @Mixin(StonecutterBlock.class)
 public class EnderPearlCrunchMixin {
     //? if >=1.21.1 {
-	/*@Inject(at = @At("HEAD"), method = "useWithoutItem", cancellable = true)
+	@Inject(at = @At("HEAD"), method = "useWithoutItem", cancellable = true)
 	private void breakEnderPearl(BlockState blockState, Level level, BlockPos blockPos, Player player, BlockHitResult blockHitResult, CallbackInfoReturnable<InteractionResult> cir) {
-	*///? } else {
-    @Inject(at = @At("HEAD"), method = "use", cancellable = true)
+	//? } else {
+    /*@Inject(at = @At("HEAD"), method = "use", cancellable = true)
     private void breakEnderPearl(BlockState blockState, Level level, BlockPos blockPos, Player player, InteractionHand interactionHand, BlockHitResult blockHitResult, CallbackInfoReturnable<InteractionResult> cir) {
-        //? }
+        *///? }
 
         if (!level.isClientSide()) {
             //? if >=1.21.1 {
-            /*ItemStack stack = player.getItemInHand(InteractionHand.MAIN_HAND);
-             *///? } else {
-            ItemStack stack = player.getItemInHand(interactionHand);
-            //? }
+            ItemStack stack = player.getItemInHand(InteractionHand.MAIN_HAND);
+             //? } else {
+            /*ItemStack stack = player.getItemInHand(interactionHand);
+            *///? }
             ServerLevel sl = (ServerLevel) level;
+            //? if >1.16.5
             if (stack.is(Items.ENDER_PEARL)) {
+            //? if <=1.16.5
+            //if (stack.getItem().equals(Items.ENDER_PEARL)) {
                 stack.shrink(1);
                 sl.playSound(null,blockPos, SoundEvents.UI_STONECUTTER_TAKE_RESULT, SoundSource.BLOCKS,1f,1f);
-                sl.addFreshEntity(new ItemEntity(level,blockPos.getX()+0.5f,blockPos.getY()+0.75f,blockPos.getZ()+0.5f,ModItems.ENDER_YOLK.getDefaultInstance(),(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f));
+                sl.addFreshEntity(new ItemEntity(level,blockPos.getX()+0.5f,blockPos.getY()+0.75f,blockPos.getZ()+0.5f,ModItems.ENDER_YOLK.getDefaultInstance()
+                        //? if >1.16.5
+                        ,(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f
+                ));
                 player.addItem(ModItems.CRACKED_ENDER_PEARL.getDefaultInstance());
-                sl.addFreshEntity(new ItemEntity(level,blockPos.getX()+0.5f ,blockPos.getY()+0.75f,blockPos.getZ()+0.5f,ModItems.ENDER_PEARL_NUGGET.getDefaultInstance(),(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f));
+                sl.addFreshEntity(new ItemEntity(level,blockPos.getX()+0.5f ,blockPos.getY()+0.75f,blockPos.getZ()+0.5f,ModItems.ENDER_PEARL_NUGGET.getDefaultInstance()
+                        //? if >1.16.5
+                        ,(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f
+                ));
 
                 ItemStack enderEssence = ModItems.ENDER_ESSENCE.getDefaultInstance();
-                enderEssence.grow(new Random().nextInt(1, 9));
-                sl.addFreshEntity(new ItemEntity(level,blockPos.getX()+0.5f,blockPos.getY()+0.75f,blockPos.getZ()+0.5f,enderEssence,(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f));
+                enderEssence.grow(new Random().nextInt(8)+1);
+                sl.addFreshEntity(new ItemEntity(level,blockPos.getX()+0.5f,blockPos.getY()+0.75f,blockPos.getZ()+0.5f,enderEssence
+                        //? if >1.16.5
+                        ,(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f,(level.getRandom().nextFloat()-0.5f)*0.3f
+                ));
 
                 cir.setReturnValue(InteractionResult.SUCCESS);
                 cir.cancel();
