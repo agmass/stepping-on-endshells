@@ -31,7 +31,7 @@ import java.util.function.Function;
 
 public class ModItems {
 
-    public static final Item ENDER_YOLK = register("ender_yolk",
+    public static Item ENDER_YOLK = register("ender_yolk",
             //? if >=1.21.4 {
             Item::new
             //? } else {
@@ -50,7 +50,7 @@ public class ModItems {
             /*new FoodProperties.Builder().alwaysEat().nutrition(1).saturationMod(0.1f).build())
              *///? }
     );
-    public static final Item SCRAMBLED_ENDER_PEARL = register("scrambled_ender_pearl",
+    public static Item SCRAMBLED_ENDER_PEARL = register("scrambled_ender_pearl",
             //? if >=1.21.4 {
             Item::new
              //? } else {
@@ -70,22 +70,22 @@ public class ModItems {
             *///? }
     );
 
-    public static final Item CRACKED_ENDER_PEARL = register("cracked_ender_pearl", Item::new, new Item.Properties()
+    public static Item CRACKED_ENDER_PEARL = register("cracked_ender_pearl", Item::new, new Item.Properties()
         //? if <=1.18 {
                     /*.tab(CreativeModeTab.TAB_MATERIALS)
         *///? }
     );
-    public static final Item ENDER_PEARL_NUGGET = register("ender_pearl_nugget", Item::new, new Item.Properties()
+    public static Item ENDER_PEARL_NUGGET = register("ender_pearl_nugget", Item::new, new Item.Properties()
         //? if <=1.18 {
             /*.tab(CreativeModeTab.TAB_MATERIALS)
         *///? }
     );
-    public static final Item FAKE_ENDER_PEARL = register("fake_ender_pearl", SnowballItem::new, new Item.Properties()
+    public static Item FAKE_ENDER_PEARL = register("fake_ender_pearl", SnowballItem::new, new Item.Properties()
         //? if <=1.18 {
             /*.tab(CreativeModeTab.TAB_TOOLS)
         *///? }
     );
-    public static final Item ENDER_ESSENCE = register("ender_essence", Item::new, new Item.Properties()
+    public static Item ENDER_ESSENCE = register("ender_essence", Item::new, new Item.Properties()
         //? if <=1.18 {
             /*.tab(CreativeModeTab.TAB_MATERIALS)
         *///? }
@@ -106,7 +106,7 @@ public class ModItems {
 
 
         //? if >1.18 {
-        Registry.register(BuiltInRegistries.ITEM, itemKey, item);
+        Registry.register(BuiltInRegistries.ITEM, SteppingOnEndshells.id(name), item);
         return item;
         //? } else {
         /*return Registry.register(Registry.ITEM, SteppingOnEndshells.id(name), item);
@@ -120,7 +120,7 @@ public class ModItems {
         //? if >1.18 {
 
         //? if >=26.1 {
-        
+
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS)
         //? } else {
         /*ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS)
@@ -133,7 +133,7 @@ public class ModItems {
 
 
         //? if >=26.1 {
-        
+
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
         //? } else {
         /*ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.FOOD_AND_DRINKS)
@@ -146,7 +146,7 @@ public class ModItems {
 
 
         //? if >=26.1 {
-        
+
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS)
         //? } else {
         /*ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.BUILDING_BLOCKS)
@@ -156,7 +156,7 @@ public class ModItems {
                 });
 
         //? if >=26.1 {
-        
+
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
         //? } else {
         /*ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)

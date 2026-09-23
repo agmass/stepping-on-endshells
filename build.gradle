@@ -54,9 +54,6 @@ processResources {
 	def minecraft = stonecutter.current.version
 	def injection = "$minecraft" as String
 	injection = "~" + injection
-    if (stonecutter.current.version == "26.3") {
-		injection = ">=26.2"
-	}
 
 	filesMatching("fabric.mod.json") {
 		expand "version": version,
@@ -66,7 +63,9 @@ processResources {
 
 
 tasks.withType(JavaCompile).configureEach {
-	if (stonecutter.current.parsed > "1.16.5") {
+	if (stonecutter.current.parsed > "1.21.11") {
+		it.options.release = 25
+	} else if (stonecutter.current.parsed > "1.16.5") {
 		it.options.release = 14
 	} else {
 		it.options.release = 8
@@ -79,7 +78,10 @@ java {
 	// If you remove this line, sources will not be generated.
 	withSourcesJar()
 
-	if (stonecutter.current.parsed > "1.16") {
+	if (stonecutter.current.parsed > "1.21.11") {
+		sourceCompatibility = JavaVersion.VERSION_25
+		targetCompatibility = JavaVersion.VERSION_25
+	} else if (stonecutter.current.parsed > "1.16.5") {
 		sourceCompatibility = JavaVersion.VERSION_14
 		targetCompatibility = JavaVersion.VERSION_14
 	} else {

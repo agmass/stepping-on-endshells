@@ -70,10 +70,11 @@ public class ModRecipeProvider extends FabricRecipeProvider {
     }
 
 
+
     //? if >=26.3 {
     @Override
-    protected RecipeProvider createRecipeProvider(HolderLookup.Provider provider, BootstrapContext<Recipe<?>> output1, BootstrapContext<Advancement> bootstrapContext1) {
-        return new RecipeProvider(output1,bootstrapContext1) {
+    protected RecipeProvider createRecipeProvider(HolderLookup.Provider provider, BootstrapContext<Recipe<?>> recipeOutput1, BootstrapContext<Advancement> bootstrapContext1) {
+        return new RecipeProvider(recipeOutput1,bootstrapContext1) {
             //? } else if >=1.21.4 {
     /*@Override
     protected RecipeProvider createRecipeProvider(HolderLookup.Provider provider, RecipeOutput output) {
@@ -89,6 +90,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 *///? } else {
                 /*public void generateRecipes(Consumer<FinishedRecipe> output) {
                 *///? }
+
 
 
                 //? if >1.18 {

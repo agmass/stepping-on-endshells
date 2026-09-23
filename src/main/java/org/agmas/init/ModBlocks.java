@@ -21,7 +21,7 @@ import java.util.function.Function;
 
 public class ModBlocks {
 
-    public static final Block ENDERSTONE = register(
+    public static Block ENDERSTONE = register(
             "enderstone",
             Block::new,
             //? if >1.19 {
