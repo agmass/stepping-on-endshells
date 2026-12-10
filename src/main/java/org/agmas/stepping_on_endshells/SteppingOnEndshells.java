@@ -1,16 +1,14 @@
-package org.agmas;
+package org.agmas.stepping_on_endshells;
 
 import net.fabricmc.api.ModInitializer;
 
 //? if >=1.21.11 {
-import net.fabricmc.loader.impl.util.log.Log;
-import net.fabricmc.loader.impl.util.log.LogCategory;
 import net.minecraft.resources.Identifier;
 //?} else {
 /*import net.minecraft.resources.ResourceLocation;
 *///? }
-import org.agmas.init.ModBlocks;
-import org.agmas.init.ModItems;
+import org.agmas.stepping_on_endshells.init.ModBlocks;
+import org.agmas.stepping_on_endshells.init.ModItems;
 
 public class SteppingOnEndshells implements ModInitializer {
 	public static final String MOD_ID = "stepping-on-endshells";

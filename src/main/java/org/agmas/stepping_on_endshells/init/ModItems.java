@@ -1,23 +1,18 @@
-package org.agmas.init;
+package org.agmas.stepping_on_endshells.init;
 
 //? if >=26.1 {
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 //? } else if >1.18 {
-
 /*import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
  *///? }
-import net.fabricmc.loader.impl.util.log.Log;
-import net.fabricmc.loader.impl.util.log.LogCategory;
 import net.minecraft.core.Registry;
 //? if >1.18 {
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 //? }
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.food.FoodProperties;
-import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 //? if >=1.21.4 {
 import net.minecraft.world.item.component.Consumables;
@@ -25,7 +20,7 @@ import net.minecraft.world.item.component.Consumables;
 /*import net.minecraft.world.item.ChorusFruitItem;
 *///? }
 import net.minecraft.world.item.SnowballItem;
-import org.agmas.SteppingOnEndshells;
+import org.agmas.stepping_on_endshells.SteppingOnEndshells;
 
 import java.util.function.Function;
 
@@ -103,7 +98,6 @@ public class ModItems {
                 .setId(itemKey)
                 //? }
         );
-
 
         //? if >1.18 {
         Registry.register(BuiltInRegistries.ITEM, SteppingOnEndshells.id(name), item);

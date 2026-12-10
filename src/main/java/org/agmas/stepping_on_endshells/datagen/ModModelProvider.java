@@ -1,4 +1,4 @@
-package org.agmas.datagen;
+package org.agmas.stepping_on_endshells.datagen;
 
 //? if >=1.18 {
 //? if >=26.1 {
@@ -19,9 +19,8 @@ import net.minecraft.data.models.ItemModelGenerators;
 import net.minecraft.data.models.model.*;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
 *///? }
-import org.agmas.init.ModBlocks;
-import org.agmas.init.ModItems;
-import java.util.concurrent.CompletableFuture;
+import org.agmas.stepping_on_endshells.init.ModBlocks;
+import org.agmas.stepping_on_endshells.init.ModItems;
 
 
 public class ModModelProvider extends FabricModelProvider {

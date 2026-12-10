@@ -1,4 +1,4 @@
-package org.agmas.datagen;
+package org.agmas.stepping_on_endshells.datagen;
 
 //? if >1.17 {
 //? if >=26.1 {
@@ -12,8 +12,8 @@ import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.core.HolderLookup;
 //? }
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
-import org.agmas.init.ModBlocks;
-import org.agmas.init.ModItems;
+import org.agmas.stepping_on_endshells.init.ModBlocks;
+import org.agmas.stepping_on_endshells.init.ModItems;
 import java.util.concurrent.CompletableFuture;
 
 

@@ -1,4 +1,4 @@
-package org.agmas.init;
+package org.agmas.stepping_on_endshells.init;
 
 import net.minecraft.core.Registry;
 //? if >1.18 {
@@ -8,7 +8,6 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 //? if <26.4 {
@@ -20,7 +19,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 //? if <=1.19 {
 /*import net.minecraft.world.level.material.Material;
 *///? }
-import org.agmas.SteppingOnEndshells;
+import org.agmas.stepping_on_endshells.SteppingOnEndshells;
 
 import java.util.function.Function;
 

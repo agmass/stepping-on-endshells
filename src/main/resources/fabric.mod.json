@@ -12,13 +12,13 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-		  "org.agmas.SteppingOnEndshells"
+			"org.agmas.stepping_on_endshells.SteppingOnEndshells"
 		],
 		"client": [
-          "org.agmas.SteppingOnEndshellsClient"
+			"org.agmas.stepping_on_endshells.SteppingOnEndshellsClient"
 		],
 		"fabric-datagen": [
-          "org.agmas.SteppingOnEndshellsDataGenerator"
+			"org.agmas.stepping_on_endshells.SteppingOnEndshellsDataGenerator"
 		]
 	},
 	"mixins": [

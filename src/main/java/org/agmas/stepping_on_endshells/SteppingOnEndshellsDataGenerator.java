@@ -1,15 +1,15 @@
-package org.agmas;
+package org.agmas.stepping_on_endshells;
 
 //? if >1.16.5 {
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 //? if >=1.18 {
 
-import org.agmas.datagen.ModModelProvider;
-import org.agmas.datagen.ModLanguageProvider;
+import org.agmas.stepping_on_endshells.datagen.ModModelProvider;
+import org.agmas.stepping_on_endshells.datagen.ModLanguageProvider;
 //? }
-import org.agmas.datagen.ModLootTableProvider;
-import org.agmas.datagen.ModRecipeProvider;
+import org.agmas.stepping_on_endshells.datagen.ModLootTableProvider;
+import org.agmas.stepping_on_endshells.datagen.ModRecipeProvider;
 
 public class SteppingOnEndshellsDataGenerator implements DataGeneratorEntrypoint {
 	@Override

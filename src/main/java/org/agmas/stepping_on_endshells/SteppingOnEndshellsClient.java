@@ -1,4 +1,4 @@
-package org.agmas;
+package org.agmas.stepping_on_endshells;
 
 import net.fabricmc.api.ClientModInitializer;
 

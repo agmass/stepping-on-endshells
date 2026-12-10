@@ -54,8 +54,10 @@ processResources {
 	def minecraft = stonecutter.current.version
 	def injection = "$minecraft" as String
 	injection = "~" + injection
-    if (stonecutter.current.version == "26.3" || stonecutter.current.version == "26.4") {
-		injection = ">=26.2"
+
+	// Makes it so the game doesn't crash on snapshots
+    if (stonecutter.current.version == "27.1") {
+		injection = ">=26.4"
 	}
 
 	filesMatching("fabric.mod.json") {

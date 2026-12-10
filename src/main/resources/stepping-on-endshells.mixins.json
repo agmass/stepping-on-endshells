@@ -1,9 +1,9 @@
 {
 	"required": true,
-	"package": "org.agmas.mixin",
+	"package": "org.agmas.stepping_on_endshells.mixin",
 	"compatibilityLevel": "JAVA_8",
 	"mixins": [
-      "EnderPearlCrunchMixin"
+		"EnderPearlCrunchMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

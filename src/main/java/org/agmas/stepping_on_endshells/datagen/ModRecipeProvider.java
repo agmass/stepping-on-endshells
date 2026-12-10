@@ -1,4 +1,4 @@
-package org.agmas.datagen;
+package org.agmas.stepping_on_endshells.datagen;
 
 //? if >1.16.5 {
 //? if >=26.1 {
@@ -20,7 +20,6 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.FinishedRecipe;
  *///? }
 //? if >=1.20.4 {
-import net.minecraft.data.recipes.RecipeOutput;
 //? }
 import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
 import net.minecraft.world.item.Items;
@@ -36,11 +35,11 @@ import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.advancements.Advancement;
 //? }
-import org.agmas.init.ModBlocks;
-import org.agmas.init.ModItems;
+import org.agmas.stepping_on_endshells.init.ModBlocks;
+import org.agmas.stepping_on_endshells.init.ModItems;
 
 import net.minecraft.data.recipes.RecipeProvider;
-import java.util.function.Consumer;
+
 import java.util.concurrent.CompletableFuture;
 
 

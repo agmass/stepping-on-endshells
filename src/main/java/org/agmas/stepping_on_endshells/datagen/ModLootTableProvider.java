@@ -1,4 +1,4 @@
-package org.agmas.datagen;
+package org.agmas.stepping_on_endshells.datagen;
 
 //? if >1.16.5 {
 //? if >=26.1 {
@@ -25,8 +25,8 @@ import net.minecraft.world.level.storage.loot.entries.LootItem;
 //import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 //? if >=26.3
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
-import org.agmas.init.ModBlocks;
-import org.agmas.init.ModItems;
+import org.agmas.stepping_on_endshells.init.ModBlocks;
+import org.agmas.stepping_on_endshells.init.ModItems;
 import java.util.concurrent.CompletableFuture;
 
 
