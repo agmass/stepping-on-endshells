@@ -6,11 +6,16 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 //? }
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+//? if <26.4 {
+/*import net.minecraft.world.level.block.SoundType;
+*///? } else {
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+//?}
 import net.minecraft.world.level.block.state.BlockBehaviour;
 //? if <=1.19 {
 /*import net.minecraft.world.level.material.Material;
@@ -29,10 +34,14 @@ public class ModBlocks {
             //? } else {
             /*BlockBehaviour.Properties.of(Material.METAL)
             *///? }
-                    //? if >1.16.5
-                    .sound(SoundType.AMETHYST)
+                    //? if >1.16.5 <26.4
+                    /*.sound(SoundType.AMETHYST)*/
                     //? if <=1.16.5
                     //.sound(SoundType.GLASS)
+                    //? if >=26.4 {
+                    .sound(BlockSoundSets.AMETHYST_BLOCK)
+                    //?}
+
                     .lightLevel((l)->15),
             true
     );
