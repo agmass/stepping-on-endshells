@@ -54,7 +54,7 @@ processResources {
 	def minecraft = stonecutter.current.version
 	def injection = "$minecraft" as String
 	injection = "~" + injection
-    if (stonecutter.current.version == "26.3") {
+    if (stonecutter.current.version == "26.3" || stonecutter.current.version == "26.4") {
 		injection = ">=26.2"
 	}
 
